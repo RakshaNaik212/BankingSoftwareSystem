@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Banking Software System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h2>Simple Banking System</h2>
+
+<div class="container">
+    <label>Account Number:</label>
+    <input type="text" id="accno">
+
+    <label>Name:</label>
+    <input type="text" id="name">
+
+    <label>Amount:</label>
+    <input type="number" id="amount">
+
+    <label>Operation:</label>
+    <select id="operation">
+        <option value="deposit">Deposit</option>
+        <option value="withdraw">Withdraw</option>
+    </select>
+
+    <button id="processBtn">Process</button>
+
+    <h3>Result:</h3>
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
